@@ -40,6 +40,13 @@ A religião ocupa um papel importante na cultura jamaicana e está presente no c
 ### Duppy
 <p>Na cultura jamaicana, os Duppies são espíritos ou fantasmas que fazem parte das crenças populares. Algumas histórias dizem que eles representam pessoas falecidas que ainda permanecem entre os vivos, enquanto outras afirmam que podem proteger determinados lugares ou assustar quem desrespeita antigas tradições</p>
 
+## Esportes Típicos
+### Atletismo
+<p>O atletismo é o esporte mais importante da Jamaica e o que mais trouxe reconhecimento internacional ao país. A Jamaica se destaca principalmente nas provas de velocidade, como os 100m e 200m rasos, formando atletas de nível mundial que conquistam medalhas em Olimpíadas e campeonatos mundiais. Esse sucesso é resultado de forte investimento em treinamentos escolares e da tradição esportiva do país.</p>
+
+### Esportes Populares
+<p>Além do atletismo, o críquete também tem grande importância histórica na Jamaica, por influência do período colonial britânico, sendo muito praticado em escolas e competições locais. O futebol é bastante popular entre os jovens e faz parte do cotidiano esportivo do país, enquanto o netball, especialmente entre mulheres, é um dos esportes coletivos mais praticados e organizados em nível nacional.</p>
+
 # Festivais
 ## Reggae Sumfest
 <p>O Reggae Sumfest é o maior festival de música do Caribe, realizado anualmente em Montego Bay. Ele atrai lendas internacionais do reggae, dancehall e soca, juntamente com artistas jamaicanos em ascensão. Por uma semana eletrizante, a ilha pulsa ao ritmo de sua forma de arte mais celebrada — uma peregrinação para os amantes da música de todo o mundo.</p>
